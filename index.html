@@ -290,8 +290,8 @@
       position: absolute;
       left: 0;
       right: 0;
-      height: 2.5px;
-      background: rgba(255, 255, 255, 0.94);
+      height: 1.5px;
+      background: rgba(255, 255, 255, 0.85);
       pointer-events: none;
       z-index: 1;
     }
@@ -350,41 +350,30 @@
       position: absolute;
       left: 0;
       right: 0;
-      height: 3px;
-      background: rgba(255, 255, 255, 0.94);
+      height: 1.5px;
+      background: rgba(255, 255, 255, 0.85);
       pointer-events: none;
       z-index: 1;
     }
-    .road-note-banner::before { top: 6px; }
-    .road-note-banner::after { bottom: 6px; }
-    /* Fixed Full-Width White Dashed Center Highway Line */
+    .road-note-banner::before { top: 5px; }
+    .road-note-banner::after { bottom: 5px; }
+    /* Fixed Full-Width Light White Dashed Center Highway Line */
     .road-center-line {
       position: absolute;
       left: 0;
       right: 0;
       top: 50%;
-      height: 3px;
-      margin-top: -1.5px;
+      height: 2px;
+      margin-top: -1px;
       background-image: repeating-linear-gradient(
         90deg,
-        rgba(255, 255, 255, 0.34) 0px,
-        rgba(255, 255, 255, 0.34) 38px,
-        transparent 38px,
-        transparent 72px
+        rgba(255, 255, 255, 0.30) 0px,
+        rgba(255, 255, 255, 0.30) 36px,
+        transparent 36px,
+        transparent 70px
       );
       pointer-events: none;
       z-index: 1;
-    }
-    .road-dashes {
-      height: 4px;
-      background-image: repeating-linear-gradient(
-        90deg,
-        #FFFFFF 0px,
-        #FFFFFF 26px,
-        transparent 26px,
-        transparent 48px
-      );
-      opacity: 0.92;
     }
     .road-note-text {
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.96), 0 1px 2px rgba(0, 0, 0, 1);
@@ -692,20 +681,16 @@
       </div>
 
       <!-- Edge-to-Edge Fixed Asphalt Road Note Banner (Local Rentals) -->
-      <div class="road-note-banner mt-7 py-5 sm:py-6" role="note" aria-label="Local rental tariff notes">
+      <div class="road-note-banner mt-7 py-4 sm:py-4.5" role="note" aria-label="Local rental tariff notes">
         <div class="road-center-line" aria-hidden="true"></div>
-        <div class="relative z-10 w-full px-4 sm:px-6 lg:px-8 flex items-center gap-4 lg:gap-6">
-          <div class="hidden xl:block road-dashes w-20 shrink-0" aria-hidden="true"></div>
-          <div class="max-w-7xl mx-auto w-full flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
-            <span class="road-sign-note self-start sm:self-center inline-flex items-center justify-center px-3 py-1 rounded text-xs sm:text-sm font-display font-extrabold tracking-wider uppercase shrink-0">
-              NOTE:
-            </span>
-            <div class="road-note-text space-y-1 text-xs sm:text-[13px] text-white font-medium leading-relaxed">
-              <p><strong class="text-gold-500 font-bold">(i) Extra Kms:</strong> Sedan ₹15/km, Ertiga ₹20/km, Crysta ₹25/km &middot; 12 Seater ₹30, 16 Seater ₹35, 22 Seater ₹45, 28 Seater ₹50, 40 Seater ₹60, 50 Seater ₹65/km.</p>
-              <p><strong class="text-gold-500 font-bold">(ii) Extra Hrs &amp; Exclusions:</strong> Cars extra hr: Sedan ₹150, Ertiga ₹200, Crysta ₹300/hr &middot; Tempo, Urbania &amp; Buses (Min. 8 Hrs / 80 Km): tolls, parking &amp; driver food allowance are additional.</p>
-            </div>
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4">
+          <span class="road-sign-note self-start sm:self-center inline-flex items-center justify-center px-3 py-1 rounded text-xs sm:text-sm font-display font-extrabold tracking-wider uppercase shrink-0">
+            NOTE:
+          </span>
+          <div class="road-note-text space-y-1 text-xs lg:text-[13px] text-white font-medium leading-snug">
+            <p class="xl:whitespace-nowrap"><strong class="text-gold-500 font-bold">(i) Extra Kms:</strong> Sedan ₹15, Ertiga ₹20, Crysta ₹25 &middot; 12S ₹30, 16S ₹35, 22S ₹45, 28S ₹50, 40S ₹60, 50S ₹65/km.</p>
+            <p class="xl:whitespace-nowrap"><strong class="text-gold-500 font-bold">(ii) Extra Hrs &amp; Exclusions:</strong> Cars: Sedan ₹150, Ertiga ₹200, Crysta ₹300/hr &middot; Tempo/Urbania/Buses (Min. 8 Hrs/80 Km): tolls, parking &amp; driver food extra.</p>
           </div>
-          <div class="hidden xl:block road-dashes w-20 shrink-0" aria-hidden="true"></div>
         </div>
       </div>
     </section>
@@ -744,20 +729,16 @@
       </div>
 
       <!-- Edge-to-Edge Fixed Asphalt Road Note Banner (Outstation Rentals) -->
-      <div class="road-note-banner mt-7 py-5 sm:py-6" role="note" aria-label="Outstation rental tariff notes">
+      <div class="road-note-banner mt-7 py-4 sm:py-4.5" role="note" aria-label="Outstation rental tariff notes">
         <div class="road-center-line" aria-hidden="true"></div>
-        <div class="relative z-10 w-full px-4 sm:px-6 lg:px-8 flex items-center gap-4 lg:gap-6">
-          <div class="hidden xl:block road-dashes w-20 shrink-0" aria-hidden="true"></div>
-          <div class="max-w-7xl mx-auto w-full flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-5">
-            <span class="road-sign-note self-start sm:self-center inline-flex items-center justify-center px-3 py-1 rounded text-xs sm:text-sm font-display font-extrabold tracking-wider uppercase shrink-0">
-              NOTE:
-            </span>
-            <div class="road-note-text space-y-1 text-xs sm:text-[13px] text-white font-medium leading-relaxed">
-              <p><strong class="text-gold-500 font-bold">(i) Billing Rule:</strong> Minimum 300 Kms per day applies across all Cars, Tempo Travellers, Urbania &amp; Buses.</p>
-              <p><strong class="text-gold-500 font-bold">(ii) Additional Charges:</strong> Tolls, border tax, parking charges &amp; driver allowance (batta) are additional.</p>
-            </div>
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row sm:items-center gap-2.5 sm:gap-4">
+          <span class="road-sign-note self-start sm:self-center inline-flex items-center justify-center px-3 py-1 rounded text-xs sm:text-sm font-display font-extrabold tracking-wider uppercase shrink-0">
+            NOTE:
+          </span>
+          <div class="road-note-text space-y-1 text-xs lg:text-[13px] text-white font-medium leading-snug">
+            <p class="lg:whitespace-nowrap"><strong class="text-gold-500 font-bold">(i) Billing Rule:</strong> Minimum 300 Kms per day applies across all Cars, Tempo Travellers, Urbania &amp; Buses.</p>
+            <p class="lg:whitespace-nowrap"><strong class="text-gold-500 font-bold">(ii) Additional Charges:</strong> Tolls, border tax, parking charges &amp; driver allowance (batta) are additional.</p>
           </div>
-          <div class="hidden xl:block road-dashes w-20 shrink-0" aria-hidden="true"></div>
         </div>
       </div>
     </section>
